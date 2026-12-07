@@ -9,9 +9,9 @@
   <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&family=Montserrat:wght@300;400;500;600;700&family=Noto+Serif+Devanagari:wght@400;500&display=swap" rel="stylesheet">
   <style>
     :root {
-      --ruby: #8a152b;
-      --ruby-deep: #4e0816;
-      --crimson-glow: #b31d38;
+      --ruby: #c94462;
+      --ruby-deep: #a63653;
+      --crimson-glow: #d9547a;
       --pearl-bg: #fff9f0;
       --silk-warm: #fdf1e0;
       --card-white: #ffffff;
@@ -26,7 +26,7 @@
     html { scroll-behavior: smooth; }
 
     body {
-      background: #24040a;
+      background: #fefdf8;
       color: var(--text-dark);
       font-family: 'Cormorant Garamond', serif;
       line-height: 1.6;
@@ -79,7 +79,7 @@
       top: 0;
       bottom: 0;
       width: 50%;
-      background: radial-gradient(circle at center, #780f23 0%, #380510 100%);
+      background: #fefdf8;
       transition: transform 1.15s cubic-bezier(0.77, 0, 0.175, 1);
       z-index: 1;
     }
@@ -110,8 +110,12 @@
       justify-content: center;
       cursor: pointer;
       transition: transform 0.3s ease;
+      background: transparent;
+      border-radius: 50%;
+      padding: 0;
+      box-shadow: none;
     }
-    .sa-logo-slot-cover:hover { transform: scale(1.04); }
+    .sa-logo-slot-cover:hover { transform: scale(1.08); }
     .sa-logo-slot-cover img {
       width: 100%;
       height: 100%;
@@ -150,9 +154,9 @@
     .hashtag-script {
       font-family: 'Alex Brush', cursive;
       font-size: 2.25rem;
-      color: var(--gold-bright);
+      color: var(--ruby);
       margin: 0.2rem 0 0.65rem;
-      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+      text-shadow: none;
     }
 
     .open-pill-btn {
@@ -226,6 +230,10 @@
       display: flex;
       align-items: center;
       justify-content: center;
+      background: linear-gradient(135deg, #c94462 0%, #a63653 100%);
+      border-radius: 12px;
+      padding: 8px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
     }
     .ganesha-slot img {
       max-width: 100%;
@@ -255,9 +263,7 @@
       font-family: 'Alex Brush', cursive;
       font-size: 4.3rem;
       line-height: 1.04;
-      background: linear-gradient(135deg, #9c1730 0%, #5e0a1a 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
+      color: #d49b27;
       font-weight: 400;
       margin: 0.2rem 0 0.3rem;
     }
@@ -820,11 +826,11 @@
     .grand-footer {
       width: 100%;
       margin-top: 2rem;
-      background: radial-gradient(circle at top center, #780f23 0%, #3b0510 100%);
+      background: #fefdf8;
       padding: 3.4rem 1.5rem 2.6rem;
       text-align: center;
       position: relative;
-      color: var(--gold-bright);
+      color: #2c0910;
       border-top: 2.5px solid var(--gold);
     }
 
@@ -835,6 +841,10 @@
       display: flex;
       align-items: center;
       justify-content: center;
+      background: transparent;
+      border-radius: 50%;
+      padding: 0;
+      box-shadow: none;
     }
     .footer-sa-logo-slot img {
       width: 100%;
@@ -846,9 +856,9 @@
     .footer-couple-script {
       font-family: 'Alex Brush', cursive;
       font-weight: 400;
-      color: var(--gold-bright);
+      color: #d49b27;
       line-height: 1.02;
-      text-shadow: 0 3px 14px rgba(0, 0, 0, 0.35);
+      text-shadow: none;
     }
     .footer-couple-script .name-line {
       display: block;
@@ -873,7 +883,7 @@
       font-size: 0.68rem;
       letter-spacing: 2.4px;
       text-transform: uppercase;
-      color: rgba(255, 245, 224, 0.88);
+      color: #2c0910;
     }
     .footer-credit .heart {
       color: #ff6b81;
@@ -885,7 +895,7 @@
       font-size: 0.98rem;
       letter-spacing: 0.5px;
       text-transform: none;
-      color: #ffe7b3;
+      color: #d49b27;
       font-weight: 600;
     }
 
@@ -938,9 +948,9 @@
     <div class="curtain-panel curtain-right"></div>
 
     <div class="curtain-center">
-      <!-- Dedicated Space for your SA Logo ('sa-monogram.png') -->
+      <!-- Dedicated Space for your SA Logo ('sa-logo.png') -->
       <div class="sa-logo-slot-cover" onclick="openInvite()" title="Tap to Open Invitation">
-        <img src="sa-monogram.png" alt="S & A Wedding Logo"
+        <img src="sa-logo.png" alt="S & A Wedding Logo" style="display: flex;"
              onerror="this.style.display='none'; document.getElementById('cover-sa-placeholder').style.display='flex';" />
         <div id="cover-sa-placeholder" class="sa-placeholder-box" style="display: none;">
           <span class="mono-letters">SA</span>
@@ -950,8 +960,8 @@
 
       <div class="hashtag-script">#SarVaMangalyaMangle</div>
 
-      <p class="eyebrow" style="color: #f5cf6b;">The Wedding Invitation Of</p>
-      <h1 style="font-family: 'Alex Brush', cursive; font-size: 3.1rem; font-weight: 400; color: #ffffff;">
+      <p class="eyebrow" style="color: #c94462;">The Wedding Invitation Of</p>
+      <h1 style="font-family: 'Alex Brush', cursive; font-size: 3.1rem; font-weight: 400; color: #2c0910;">
         Sarang &amp; Apurva
       </h1>
 
@@ -966,7 +976,7 @@
     <div class="hero-wrapper">
       <div class="hero-card">
         <div class="ganesha-slot">
-          <img src="ganesha-logo.png" alt="Shri Ganesha"
+          <img src="ganesha-logo.png" alt="Shri Ganesha" style="display: flex;"
                onerror="this.style.display='none'; document.getElementById('ganesha-fallback').style.display='flex';" />
           <div id="ganesha-fallback" style="display: none; width: 70px; height: 70px; border-radius: 50%; border: 1.5px dashed var(--gold); align-items: center; justify-content: center; flex-direction: column; color: var(--ruby);">
             <span style="font-size: 1.6rem; line-height: 1;">ॐ</span>
@@ -1240,7 +1250,7 @@
          ================================================= -->
     <footer class="grand-footer reveal">
       <div class="footer-sa-logo-slot">
-        <img src="sa-monogram.png" alt="Sarang & Apurva Wedding Logo"
+        <img src="sa-logo.png" alt="Sarang & Apurva Wedding Logo" style="display: flex;"
              onerror="this.style.display='none'; document.getElementById('footer-sa-placeholder').style.display='flex';" />
         <div id="footer-sa-placeholder" class="sa-placeholder-box" style="display: none;">
           <span class="mono-letters">SA</span>
